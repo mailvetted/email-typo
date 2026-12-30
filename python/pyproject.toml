@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "email-typo"
+dynamic = ["version"]
+description = "Did you mean jane@gmail.com? Suggests the right email address when the domain is mistyped. Offline, no dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Mailvetted", email = "support@mailvetted.com" }]
+keywords = ["email", "typo", "did you mean", "mailcheck", "email validation", "signup"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Topic :: Communications :: Email",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/mailvetted/email-typo"
+Issues = "https://github.com/mailvetted/email-typo/issues"
+
+[tool.hatch.version]
+path = "src/email_typo/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/email_typo"]
